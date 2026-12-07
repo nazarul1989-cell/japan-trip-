@@ -1,0 +1,75 @@
+@font-face { font-family: "Anton"; src: url("assets/fonts/Anton-400.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Mont"; src: url("assets/fonts/Montserrat-900.woff2") format("woff2"); font-weight: 100 900; }
+:root { --y: #FFD60A; --r: #E63946; --k: #0d0d0d; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+#root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Mont", sans-serif; font-weight: 900; }
+.layer { position: absolute; inset: 0; pointer-events: none; }
+.shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+.flash { position: absolute; inset: 0; background: #fff; opacity: 0; }
+.prog { position: absolute; top: 0; left: 0; right: 0; height: 9px; background: rgba(255,255,255,.18); }
+#progfill { height: 100%; background: var(--y); transform-origin: 0 50%; }
+.stroke { -webkit-text-stroke: 12px #000; paint-order: stroke fill; }
+
+/* hook */
+.shade { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 45%, rgba(0,0,0,.15), rgba(0,0,0,.65)); }
+.hook { position: absolute; left: 60px; right: 100px; top: 380px; text-align: center; }
+.hook-tag { display: inline-block; background: var(--r); color: #fff; font-size: 34px; white-space: nowrap; padding: 14px 34px; border-radius: 999px; letter-spacing: .02em; box-shadow: 0 10px 0 rgba(0,0,0,.35); }
+.hook-5 { font-family: "Anton"; font-size: 330px; line-height: 1; color: var(--y); margin-top: 18px;
+  -webkit-text-stroke: 16px #000; paint-order: stroke fill; text-shadow: 0 18px 0 rgba(0,0,0,.45); }
+.hook-l2, .hook-l3 { font-family: "Anton"; color: #fff; line-height: 1.02; -webkit-text-stroke: 12px #000; paint-order: stroke fill; text-shadow: 0 12px 0 rgba(0,0,0,.45); }
+.hook-l2 { font-size: 100px; }
+.hook-l3 { font-size: 112px; display: flex; align-items: center; justify-content: center; gap: 26px; }
+.flag { width: 126px; height: 84px; background: #fff; border: 6px solid #000; border-radius: 12px; display: flex; align-items: center; justify-content: center; }
+.flag i { width: 48px; height: 48px; border-radius: 50%; background: #BC002D; display: block; }
+
+/* lower third */
+.lower { position: absolute; left: 110px; top: 310px; display: flex; align-items: center; gap: 22px; background: rgba(13,13,13,.78); border-left: 10px solid var(--y); padding: 22px 34px 22px 26px; border-radius: 18px; }
+.lower b { display: block; color: #fff; font-size: 48px; letter-spacing: .02em; }
+.lower span { display: block; color: var(--y); font-size: 30px; letter-spacing: .08em; margin-top: 4px; }
+.pin { width: 40px; height: 40px; border-radius: 50% 50% 50% 0; background: var(--r); transform: rotate(-45deg); position: relative; flex: none; }
+.pin::after { content: ""; position: absolute; width: 14px; height: 14px; background: #fff; border-radius: 50%; left: 13px; top: 13px; }
+
+/* tip cards */
+.tipcard { position: absolute; left: 110px; right: 150px; top: 500px; text-align: center; background: rgba(12,12,12,.80); border: 6px solid var(--y); border-radius: 40px; padding: 44px 30px 50px; box-shadow: 0 24px 60px rgba(0,0,0,.55); }
+.tipno { display: inline-block; background: var(--y); color: #000; font-size: 46px; padding: 8px 30px; border-radius: 999px; letter-spacing: .04em; }
+.tipa { color: #fff; font-size: 58px; margin-top: 22px; letter-spacing: .02em; }
+.tipb { font-family: "Anton"; color: var(--y); font-size: 112px; line-height: 1.02; margin-top: 6px; }
+.tippill { position: absolute; top: 300px; left: 80px; right: 120px; margin: 0 auto; width: max-content; display: flex; align-items: center; gap: 18px; background: var(--y); color: #000; font-size: 36px; padding: 14px 34px 14px 16px; border-radius: 999px; border: 5px solid #000; box-shadow: 0 10px 0 rgba(0,0,0,.35); }
+.tippill .pn { width: 62px; height: 62px; border-radius: 50%; background: #000; color: var(--y); display: flex; align-items: center; justify-content: center; font-size: 38px; }
+.dots { position: absolute; top: 410px; left: 80px; right: 120px; margin: 0 auto; width: max-content; display: flex; gap: 14px; }
+.dots i { width: 18px; height: 18px; border-radius: 50%; background: rgba(255,255,255,.45); border: 3px solid rgba(0,0,0,.5); }
+.dots i.on { background: var(--y); }
+
+/* stickers */
+.stk-wrap { position: absolute; }
+.chip { font-size: 58px; padding: 16px 36px; border-radius: 22px; background: #fff; color: #000; border: 5px solid #000; box-shadow: 0 10px 0 rgba(0,0,0,.4); white-space: nowrap; }
+.chip.c2 { background: #000; color: #fff; border-color: #fff; }
+.chip.c3 { background: var(--r); color: #fff; }
+.chip.c4 { background: var(--y); font-size: 46px; }
+.tag { font-size: 58px; padding: 18px 36px; border-radius: 18px; background: var(--y); color: #000; border: 5px solid #000; box-shadow: 0 12px 0 rgba(0,0,0,.4); white-space: nowrap; }
+.tag.red { background: var(--r); color: #fff; font-family: "Anton"; font-size: 96px; font-weight: 400; }
+.stamp { font-family: "Anton"; font-weight: 400; font-size: 120px; line-height: 1; color: #C8102E; text-align: center; border: 12px solid #C8102E; border-radius: 22px; padding: 18px 40px; background: rgba(255,255,255,.88); box-shadow: 0 16px 40px rgba(0,0,0,.4); }
+.loc { display: flex; align-items: center; gap: 22px; font-size: 40px; padding: 18px 34px 18px 24px; border-radius: 999px; background: #fff; color: #000; border: 5px solid #000; box-shadow: 0 10px 0 rgba(0,0,0,.4); white-space: nowrap; }
+.sale { width: 380px; height: 380px; border-radius: 50%; background: var(--r); color: #fff; font-family: "Anton"; font-weight: 400; font-size: 150px; display: flex; align-items: center; justify-content: center; border: 12px solid #fff; box-shadow: 0 18px 40px rgba(0,0,0,.45); }
+.sale small { font-size: 90px; margin-left: 6px; color: var(--y); }
+.chk { display: flex; align-items: center; gap: 22px; font-size: 54px; padding: 16px 38px 16px 18px; border-radius: 999px; background: #fff; color: #000; border: 5px solid #000; box-shadow: 0 10px 0 rgba(0,0,0,.4); white-space: nowrap; }
+.tick { width: 66px; height: 66px; border-radius: 50%; background: #22B14C; position: relative; flex: none; }
+.tick::after { content: ""; position: absolute; left: 22px; top: 11px; width: 16px; height: 32px; border-right: 8px solid #fff; border-bottom: 8px solid #fff; transform: rotate(45deg); }
+
+/* pesanan banner */
+.banner { position: absolute; top: 310px; left: 80px; right: 120px; margin: 0 auto; width: max-content; background: var(--y); color: #000; font-size: 48px; padding: 18px 38px; border-radius: 24px; border: 6px solid #000; box-shadow: 0 14px 0 rgba(0,0,0,.4); }
+
+/* outro */
+.outro { position: absolute; left: 60px; right: 100px; top: 880px; text-align: center; }
+.o1, .o2 { font-family: "Anton"; font-weight: 400; line-height: 1; -webkit-text-stroke: 14px #000; paint-order: stroke fill; text-shadow: 0 16px 0 rgba(0,0,0,.45); }
+.o1 { font-size: 120px; color: #fff; }
+.o2 { font-size: 160px; color: var(--y); }
+.follow { position: absolute; top: 980px; left: 80px; right: 120px; margin: 0 auto; width: max-content; text-align: center; background: #fff; color: #000; font-size: 54px; padding: 24px 48px; border-radius: 28px; border: 6px solid #000; box-shadow: 0 14px 0 rgba(0,0,0,.4); }
+.follow b { color: var(--r); }
+.follow span { display: block; font-size: 30px; color: #444; margin-top: 6px; letter-spacing: .02em; }
+
+/* captions */
+.cap { position: absolute; left: 120px; right: 220px; top: 1030px; text-align: center; font-size: 68px; line-height: 1.12; color: #fff; letter-spacing: .01em;
+  -webkit-text-stroke: 13px #000; paint-order: stroke fill; text-shadow: 0 8px 0 rgba(0,0,0,.5); }
+.cap span { display: inline-block; margin: 0 6px; }

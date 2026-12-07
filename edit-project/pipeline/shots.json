@@ -1,0 +1,271 @@
+{
+"shots": [
+{
+"clip": "IMG_2095.MOV",
+"ms": 1.0,
+"start": 0,
+"dur": 1.38,
+"sent": 0
+},
+{
+"clip": "IMG_2154.MOV",
+"ms": 1.5,
+"start": 1.38,
+"dur": 1.38,
+"sent": 0
+},
+{
+"clip": "9C6B4147.mp4",
+"ms": 0.3,
+"start": 2.76,
+"dur": 1.5,
+"sent": 1
+},
+{
+"clip": "9C6B4147.mp4",
+"ms": 2.0,
+"start": 4.26,
+"dur": 2.09,
+"sent": 2
+},
+{
+"clip": "IMG_1998.MOV",
+"ms": 3.0,
+"start": 6.35,
+"dur": 2.09,
+"sent": 2
+},
+{
+"clip": "IMG_2094.MOV",
+"ms": 1.0,
+"start": 8.44,
+"dur": 1.86,
+"sent": 3
+},
+{
+"clip": "IMG_1990.MOV",
+"ms": 2.0,
+"start": 10.3,
+"dur": 1.86,
+"sent": 3
+},
+{
+"clip": "IMG_2030.MOV",
+"ms": 0.8,
+"start": 12.16,
+"dur": 2.57,
+"sent": 4
+},
+{
+"clip": "IMG_1870.MOV",
+"ms": 1.0,
+"start": 14.73,
+"dur": 2.39,
+"sent": 5
+},
+{
+"clip": "IMG_1997.MOV",
+"ms": 1.0,
+"start": 17.12,
+"dur": 2.21,
+"sent": 6
+},
+{
+"clip": "IMG_1989.MOV",
+"ms": 0.8,
+"start": 19.33,
+"dur": 1.64,
+"sent": 7
+},
+{
+"clip": "IMG_2154.MOV",
+"ms": 3.5,
+"start": 20.97,
+"dur": 1.64,
+"sent": 7
+},
+{
+"clip": "IMG_1992.MOV",
+"ms": 8.0,
+"start": 22.61,
+"dur": 2.21,
+"sent": 8
+},
+{
+"clip": "IMG_2091.MOV",
+"ms": 0.5,
+"start": 24.82,
+"dur": 2.83,
+"sent": 9
+},
+{
+"clip": "IMG_2095.MOV",
+"ms": 3.5,
+"start": 27.65,
+"dur": 2.51,
+"sent": 10
+},
+{
+"clip": "IMG_2088.MOV",
+"ms": 1.0,
+"start": 30.16,
+"dur": 2.16,
+"sent": 11
+},
+{
+"clip": "IMG_1990.MOV",
+"ms": 4.5,
+"start": 32.32,
+"dur": 2.76,
+"sent": 12
+},
+{
+"clip": "IMG_2049.MOV",
+"ms": 0.5,
+"start": 35.08,
+"dur": 2.11,
+"sent": 13
+},
+{
+"clip": "IMG_1998.MOV",
+"ms": 9.0,
+"start": 37.19,
+"dur": 1.715,
+"sent": 14
+},
+{
+"clip": "IMG_1985.MOV",
+"ms": 1.0,
+"start": 38.905,
+"dur": 1.715,
+"sent": 14
+},
+{
+"clip": "IMG_2031.MOV",
+"ms": 1.0,
+"start": 40.62,
+"dur": 3.01,
+"sent": 15
+},
+{
+"clip": "IMG_1984.MOV",
+"ms": 0.8,
+"start": 43.63,
+"dur": 1.59,
+"sent": 16
+},
+{
+"clip": "IMG_2085.MOV",
+"ms": 2.0,
+"start": 45.22,
+"dur": 2.62,
+"sent": 17
+},
+{
+"clip": "IMG_2084.MOV",
+"ms": 3.0,
+"start": 47.84,
+"dur": 2.62,
+"sent": 17
+},
+{
+"clip": "IMG_1992.MOV",
+"ms": 16.0,
+"start": 50.46,
+"dur": 2.52,
+"sent": 18
+},
+{
+"clip": "IMG_2168.MOV",
+"ms": 0.0,
+"start": 52.98,
+"dur": 2.06,
+"sent": 19
+},
+{
+"clip": "IMG_2168.MOV",
+"ms": 2.2,
+"start": 55.04,
+"dur": 1.35,
+"sent": 20
+},
+{
+"clip": "IMG_1991.MOV",
+"ms": 1.5,
+"start": 56.39,
+"dur": 2.445,
+"sent": 21
+},
+{
+"clip": "IMG_2043.MOV",
+"ms": 1.5,
+"start": 58.835,
+"dur": 2.445,
+"sent": 21
+},
+{
+"clip": "9C6B4147.mp4",
+"ms": 7.5,
+"start": 61.28,
+"dur": 1.03,
+"sent": 22
+},
+{
+"clip": "IMG_1997.MOV",
+"ms": 4.0,
+"start": 62.31,
+"dur": 2.27,
+"sent": 23
+},
+{
+"clip": "IMG_1985.MOV",
+"ms": 3.5,
+"start": 64.58,
+"dur": 1.62,
+"sent": 24
+},
+{
+"clip": "IMG_1986.MOV",
+"ms": 0.5,
+"start": 66.2,
+"dur": 1.62,
+"sent": 24
+},
+{
+"clip": "IMG_1971.MOV",
+"ms": 1.5,
+"start": 67.82,
+"dur": 1.925,
+"sent": 25
+},
+{
+"clip": "IMG_1964.MOV",
+"ms": 1.5,
+"start": 69.745,
+"dur": 1.925,
+"sent": 25
+},
+{
+"clip": "IMG_2089.MOV",
+"ms": 0.5,
+"start": 71.67,
+"dur": 2.535,
+"sent": 26
+},
+{
+"clip": "IMG_2085.MOV",
+"ms": 7.0,
+"start": 74.205,
+"dur": 2.535,
+"sent": 26
+},
+{
+"clip": "9C6B4147.mp4",
+"ms": 9.38,
+"start": 76.74,
+"dur": 5.54,
+"sent": 27
+}
+],
+"end": 82.28
+}
