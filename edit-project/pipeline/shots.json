@@ -15,22 +15,22 @@
 "sent": 0
 },
 {
-"clip": "9C6B4147.mp4",
-"ms": 0.3,
+"clip": "IMG_2086.MOV",
+"ms": 1.0,
 "start": 2.76,
 "dur": 1.5,
 "sent": 1
 },
 {
-"clip": "9C6B4147.mp4",
-"ms": 2.0,
+"clip": "IMG_1870.MOV",
+"ms": 4.0,
 "start": 4.26,
 "dur": 2.09,
 "sent": 2
 },
 {
-"clip": "IMG_1998.MOV",
-"ms": 3.0,
+"clip": "IMG_2094.MOV",
+"ms": 3.5,
 "start": 6.35,
 "dur": 2.09,
 "sent": 2
@@ -72,7 +72,7 @@
 },
 {
 "clip": "IMG_1989.MOV",
-"ms": 0.8,
+"ms": 0.0,
 "start": 19.33,
 "dur": 1.64,
 "sent": 7
@@ -127,8 +127,8 @@
 "sent": 13
 },
 {
-"clip": "IMG_1998.MOV",
-"ms": 9.0,
+"clip": "IMG_1990.MOV",
+"ms": 0.0,
 "start": 37.19,
 "dur": 1.715,
 "sent": 14
@@ -163,7 +163,7 @@
 },
 {
 "clip": "IMG_2084.MOV",
-"ms": 3.0,
+"ms": 1.5,
 "start": 47.84,
 "dur": 2.62,
 "sent": 17
@@ -197,15 +197,15 @@
 "sent": 21
 },
 {
-"clip": "IMG_2043.MOV",
-"ms": 1.5,
+"clip": "IMG_2042.MOV",
+"ms": 0.6,
 "start": 58.835,
 "dur": 2.445,
 "sent": 21
 },
 {
-"clip": "9C6B4147.mp4",
-"ms": 7.5,
+"clip": "IMG_2092.MOV",
+"ms": 1.0,
 "start": 61.28,
 "dur": 1.03,
 "sent": 22
@@ -260,10 +260,17 @@
 "sent": 26
 },
 {
-"clip": "9C6B4147.mp4",
-"ms": 9.38,
+"clip": "IMG_2090.MOV",
+"ms": 0.5,
 "start": 76.74,
-"dur": 5.54,
+"dur": 2.77,
+"sent": 27
+},
+{
+"clip": "IMG_2044.MOV",
+"ms": 0.5,
+"start": 79.51,
+"dur": 2.77,
 "sent": 27
 }
 ],
