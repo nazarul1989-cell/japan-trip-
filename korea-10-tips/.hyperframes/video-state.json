@@ -1469,5 +1469,18 @@
       ]
     },
     "unversioned": []
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "7324c1ff-544f-4333-8a15-13d241e7ca2e",
+      "completedAt": 1796664468611,
+      "output": "/home/user/japan-trip-/korea-10-tips/renders/PREVIEW_korea-10-tips.mp4",
+      "status": "completed",
+      "revision": "02ec4482-35ad-4a87-9ee2-c642b403a18c"
+    },
+    "retainedRevisions": [
+      "02ec4482-35ad-4a87-9ee2-c642b403a18c"
+    ]
+  },
+  "pendingArtifactCleanup": []
 }
